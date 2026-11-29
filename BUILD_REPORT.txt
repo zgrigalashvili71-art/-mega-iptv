@@ -8,9 +8,9 @@ FAST TV EXTRA: added=617, duplicate_urls_skipped=1
 PLUTO TV GLOBAL: added=1678, duplicate_urls_skipped=1431
 PLEX TV GLOBAL: added=2187, duplicate_urls_skipped=0
 SAMSUNG TV PLUS GLOBAL: added=2660, duplicate_urls_skipped=9
-ROKU CHANNEL: added=258, duplicate_urls_skipped=1
+ROKU CHANNEL: added=256, duplicate_urls_skipped=1
 TUBI LIVE TV: added=174, duplicate_urls_skipped=2
 XUMO FAST: added=438, duplicate_urls_skipped=0
 LOCAL NOW: added=542, duplicate_urls_skipped=0
 
-TOTAL UNIQUE STREAM URLS: 21626
+TOTAL UNIQUE STREAM URLS: 21624
