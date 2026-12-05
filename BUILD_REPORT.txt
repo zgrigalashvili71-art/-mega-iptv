@@ -5,12 +5,12 @@ FREE-TV: added=1400, duplicate_urls_skipped=784
 PUBLIC-IPTV: added=36, duplicate_urls_skipped=72
 GEORGIA EXTRA: added=58, duplicate_urls_skipped=12
 FAST TV EXTRA: added=617, duplicate_urls_skipped=1
-PLUTO TV GLOBAL: added=1674, duplicate_urls_skipped=1441
-PLEX TV GLOBAL: added=2852, duplicate_urls_skipped=0
+PLUTO TV GLOBAL: added=1676, duplicate_urls_skipped=1441
+PLEX TV GLOBAL: added=2876, duplicate_urls_skipped=0
 SAMSUNG TV PLUS GLOBAL: added=2681, duplicate_urls_skipped=9
-ROKU CHANNEL: added=253, duplicate_urls_skipped=1
+ROKU CHANNEL: added=250, duplicate_urls_skipped=1
 TUBI LIVE TV: added=275, duplicate_urls_skipped=2
 XUMO FAST: added=438, duplicate_urls_skipped=0
 LOCAL NOW: added=542, duplicate_urls_skipped=0
 
-TOTAL UNIQUE STREAM URLS: 22312
+TOTAL UNIQUE STREAM URLS: 22335
