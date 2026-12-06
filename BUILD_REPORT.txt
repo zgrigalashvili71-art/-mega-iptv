@@ -1,7 +1,7 @@
 MEGA IPTV V2 BUILD REPORT
 =========================
-IPTV-ORG WORLD: added=11486, duplicate_urls_skipped=0
-FREE-TV: added=1400, duplicate_urls_skipped=784
+IPTV-ORG WORLD: added=11548, duplicate_urls_skipped=0
+FREE-TV: added=1401, duplicate_urls_skipped=783
 PUBLIC-IPTV: added=36, duplicate_urls_skipped=72
 GEORGIA EXTRA: added=58, duplicate_urls_skipped=12
 FAST TV EXTRA: added=617, duplicate_urls_skipped=1
@@ -13,4 +13,4 @@ TUBI LIVE TV: added=275, duplicate_urls_skipped=2
 XUMO FAST: added=438, duplicate_urls_skipped=0
 LOCAL NOW: added=542, duplicate_urls_skipped=0
 
-TOTAL UNIQUE STREAM URLS: 22335
+TOTAL UNIQUE STREAM URLS: 22398
