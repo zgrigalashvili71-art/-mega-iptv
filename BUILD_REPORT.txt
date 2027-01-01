@@ -1,16 +1,16 @@
 MEGA IPTV V2 BUILD REPORT
 =========================
-IPTV-ORG WORLD: added=11204, duplicate_urls_skipped=0
+IPTV-ORG WORLD: added=11209, duplicate_urls_skipped=0
 FREE-TV: added=1497, duplicate_urls_skipped=699
 PUBLIC-IPTV: added=36, duplicate_urls_skipped=72
 GEORGIA EXTRA: added=58, duplicate_urls_skipped=12
 FAST TV EXTRA: added=617, duplicate_urls_skipped=1
-PLUTO TV GLOBAL: added=1702, duplicate_urls_skipped=1437
+PLUTO TV GLOBAL: added=1699, duplicate_urls_skipped=1438
 PLEX TV GLOBAL: added=2876, duplicate_urls_skipped=0
-SAMSUNG TV PLUS GLOBAL: added=5133, duplicate_urls_skipped=10
+SAMSUNG TV PLUS GLOBAL: added=5134, duplicate_urls_skipped=10
 ROKU CHANNEL: added=266, duplicate_urls_skipped=1
 TUBI LIVE TV: FAILED - HTTP Error 404: Not Found
 XUMO FAST: added=444, duplicate_urls_skipped=0
 LOCAL NOW: added=542, duplicate_urls_skipped=0
 
-TOTAL UNIQUE STREAM URLS: 24375
+TOTAL UNIQUE STREAM URLS: 24378
